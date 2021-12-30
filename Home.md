@@ -8,3 +8,6 @@
 
 # Deliverables
 1. [Statement of Business Task](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/1.1-Deliverable#objective)
+2. [Description of all data sources used]
+3. 
+4.
