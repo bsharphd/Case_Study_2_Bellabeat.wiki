@@ -7,11 +7,11 @@
 2. [Prepare Data for Exploration](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/2.-Prepare)
 3. [Analyze Data to Answer Questions](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/3.-Analyze)
 4. [Share Data Through the Art of Visualization](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/4.-Share)
-5. [Act] (https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/5.-Act)
+5. [Act](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/5.-Act)
 
 
 # Deliverables
-1. [Statement of Business Task](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/1.1-Deliverable#objective)
-2. [Description of all data sources used]
+1. [Statement of Business Task](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/1.1-Deliverable)
+2. [Description of all data sources used](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/2.1-Deliverable)
 3. Documentation of any cleaning or manipulation of data
 4.
