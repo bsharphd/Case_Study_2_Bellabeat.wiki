@@ -5,7 +5,7 @@
 # Data Analysis Process
 1. [Ask Questions to Make Data-Driven Decisions](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/1.-Ask)
 2. [Prepare Data for Exploration](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/2.-Prepare)
-3. [Process](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/3.-Process)
+3. [Process Data from Dirty to Clean](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/3.-Process)
 3. [Analyze Data to Answer Questions](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/4.-Analyze)
 4. [Share Data Through the Art of Visualization](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/5.-Share)
 5. [Act](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/6.-Act)
