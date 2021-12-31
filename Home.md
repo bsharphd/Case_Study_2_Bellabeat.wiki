@@ -14,6 +14,6 @@
 # Deliverables
 1. [Statement of Business Task](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/1.1-Deliverable)
 2. [Description of all data sources used](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/2.1-Deliverable)
-3. [Documentation of any cleaning or manipulation of data]
+3. [Documentation of any cleaning or manipulation of data](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/3.1-Deliverable)
 4. [Supporting visualizations and key findings]
 5. [Your top high-level insights based on your analysis]
