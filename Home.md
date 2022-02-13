@@ -2,7 +2,7 @@
 
 ***
 
-# Data Analysis Process
+## Data Analysis Process
 1. [Ask Questions to Make Data-Driven Decisions](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/1.-Ask)
 2. [Prepare Data for Exploration](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/2.-Prepare)
 3. [Process Data from Dirty to Clean](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/3.-Process)
@@ -11,7 +11,7 @@
 6. [Act](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/6.-Act)
 7. [Wrap-up](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/7.-Wrap-up)
 
-# Deliverables
+## Deliverables
 1. [Statement of Business Task](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/1.1-Deliverable)
 2. [Description of all data sources used](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/2.1-Deliverable)
 3. [Documentation of any cleaning or manipulation of data](https://github.com/bsharphd/Case_Study_2_Bellabeat/wiki/3.1-Deliverable)
